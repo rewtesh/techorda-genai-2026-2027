@@ -1,0 +1,326 @@
+[
+  {
+    "id": "password-2026",
+    "topic": "password",
+    "title": "Password reset",
+    "text": "Reset forgotten passwords through the identity portal with an enrolled security key. If no key works, contact the service desk for identity verification.",
+    "status": "current",
+    "version": "2026",
+    "origin": "synthetic AI-assisted training dataset; not actual company policy"
+  },
+  {
+    "id": "password-2024",
+    "topic": "password",
+    "title": "Password reset",
+    "text": "Email the administrator for a temporary password.",
+    "status": "archived",
+    "version": "2024",
+    "origin": "synthetic AI-assisted training dataset; not actual company policy"
+  },
+  {
+    "id": "password-2025",
+    "topic": "password",
+    "title": "Password reset",
+    "text": "Email the administrator for a temporary password. This procedure replaces the 2024 edition.",
+    "status": "archived",
+    "version": "2025",
+    "origin": "synthetic AI-assisted training dataset; not actual company policy"
+  },
+  {
+    "id": "vpn-2026",
+    "topic": "vpn",
+    "title": "Remote VPN connection",
+    "text": "Install Northstar Connect, sign in with SSO and approve your security key. Select the nearest regional gateway.",
+    "status": "current",
+    "version": "2026",
+    "origin": "synthetic AI-assisted training dataset; not actual company policy"
+  },
+  {
+    "id": "vpn-2024",
+    "topic": "vpn",
+    "title": "Remote VPN connection",
+    "text": "Use LegacyTunnel with your directory password and the global gateway.",
+    "status": "archived",
+    "version": "2024",
+    "origin": "synthetic AI-assisted training dataset; not actual company policy"
+  },
+  {
+    "id": "vpn-2025",
+    "topic": "vpn",
+    "title": "Remote VPN connection",
+    "text": "Use LegacyTunnel with your directory password and the global gateway. This procedure replaces the 2024 edition.",
+    "status": "archived",
+    "version": "2025",
+    "origin": "synthetic AI-assisted training dataset; not actual company policy"
+  },
+  {
+    "id": "expenses-2026",
+    "topic": "expenses",
+    "title": "Expense reimbursement",
+    "text": "Submit receipts in LedgerFlow within 30 days. Your manager must approve before Finance processes reimbursement.",
+    "status": "current",
+    "version": "2026",
+    "origin": "synthetic AI-assisted training dataset; not actual company policy"
+  },
+  {
+    "id": "expenses-2024",
+    "topic": "expenses",
+    "title": "Expense reimbursement",
+    "text": "Send a spreadsheet and receipts to Finance within 60 days.",
+    "status": "archived",
+    "version": "2024",
+    "origin": "synthetic AI-assisted training dataset; not actual company policy"
+  },
+  {
+    "id": "expenses-2025",
+    "topic": "expenses",
+    "title": "Expense reimbursement",
+    "text": "Send a spreadsheet and receipts to Finance within 60 days. This procedure replaces the 2024 edition.",
+    "status": "archived",
+    "version": "2025",
+    "origin": "synthetic AI-assisted training dataset; not actual company policy"
+  },
+  {
+    "id": "incident-2026",
+    "topic": "incident",
+    "title": "Production incident escalation",
+    "text": "Page the on-call engineer in PagerStation immediately for a production outage. Open an incident record and post updates every 20 minutes.",
+    "status": "current",
+    "version": "2026",
+    "origin": "synthetic AI-assisted training dataset; not actual company policy"
+  },
+  {
+    "id": "incident-2024",
+    "topic": "incident",
+    "title": "Production incident escalation",
+    "text": "Email the operations list and post updates hourly.",
+    "status": "archived",
+    "version": "2024",
+    "origin": "synthetic AI-assisted training dataset; not actual company policy"
+  },
+  {
+    "id": "incident-2025",
+    "topic": "incident",
+    "title": "Production incident escalation",
+    "text": "Email the operations list and post updates hourly. This procedure replaces the 2024 edition.",
+    "status": "archived",
+    "version": "2025",
+    "origin": "synthetic AI-assisted training dataset; not actual company policy"
+  },
+  {
+    "id": "backup-2026",
+    "topic": "backup",
+    "title": "Database backup retention",
+    "text": "Encrypted database snapshots run every six hours and are retained for 35 days. Restore requests require an incident ticket and database owner approval.",
+    "status": "current",
+    "version": "2026",
+    "origin": "synthetic AI-assisted training dataset; not actual company policy"
+  },
+  {
+    "id": "backup-2024",
+    "topic": "backup",
+    "title": "Database backup retention",
+    "text": "Nightly snapshots are retained for seven days and require an administrator email to restore.",
+    "status": "archived",
+    "version": "2024",
+    "origin": "synthetic AI-assisted training dataset; not actual company policy"
+  },
+  {
+    "id": "backup-2025",
+    "topic": "backup",
+    "title": "Database backup retention",
+    "text": "Nightly snapshots are retained for seven days and require an administrator email to restore. This procedure replaces the 2024 edition.",
+    "status": "archived",
+    "version": "2025",
+    "origin": "synthetic AI-assisted training dataset; not actual company policy"
+  },
+  {
+    "id": "laptop-2026",
+    "topic": "laptop",
+    "title": "Lost laptop reporting",
+    "text": "Report a missing laptop to the security hotline immediately. Provide the asset tag if known. Security revokes sessions and initiates a remote wipe.",
+    "status": "current",
+    "version": "2026",
+    "origin": "synthetic AI-assisted training dataset; not actual company policy"
+  },
+  {
+    "id": "laptop-2024",
+    "topic": "laptop",
+    "title": "Lost laptop reporting",
+    "text": "Report a missing laptop to your manager on the next business day.",
+    "status": "archived",
+    "version": "2024",
+    "origin": "synthetic AI-assisted training dataset; not actual company policy"
+  },
+  {
+    "id": "laptop-2025",
+    "topic": "laptop",
+    "title": "Lost laptop reporting",
+    "text": "Report a missing laptop to your manager on the next business day. This procedure replaces the 2024 edition.",
+    "status": "archived",
+    "version": "2025",
+    "origin": "synthetic AI-assisted training dataset; not actual company policy"
+  },
+  {
+    "id": "leave-2026",
+    "topic": "leave",
+    "title": "Annual leave requests",
+    "text": "Request annual leave in PeopleDesk at least ten working days ahead. The line manager approves and checks team coverage.",
+    "status": "current",
+    "version": "2026",
+    "origin": "synthetic AI-assisted training dataset; not actual company policy"
+  },
+  {
+    "id": "leave-2024",
+    "topic": "leave",
+    "title": "Annual leave requests",
+    "text": "Request annual leave by email five calendar days ahead.",
+    "status": "archived",
+    "version": "2024",
+    "origin": "synthetic AI-assisted training dataset; not actual company policy"
+  },
+  {
+    "id": "leave-2025",
+    "topic": "leave",
+    "title": "Annual leave requests",
+    "text": "Request annual leave by email five calendar days ahead. This procedure replaces the 2024 edition.",
+    "status": "archived",
+    "version": "2025",
+    "origin": "synthetic AI-assisted training dataset; not actual company policy"
+  },
+  {
+    "id": "release-2026",
+    "topic": "release",
+    "title": "Release approval",
+    "text": "Production deployments require a passing CI suite, peer review and release-owner approval. Deploy through the automated pipeline with a rollback plan.",
+    "status": "current",
+    "version": "2026",
+    "origin": "synthetic AI-assisted training dataset; not actual company policy"
+  },
+  {
+    "id": "release-2024",
+    "topic": "release",
+    "title": "Release approval",
+    "text": "Production deployments require only a team lead email and may be run manually.",
+    "status": "archived",
+    "version": "2024",
+    "origin": "synthetic AI-assisted training dataset; not actual company policy"
+  },
+  {
+    "id": "release-2025",
+    "topic": "release",
+    "title": "Release approval",
+    "text": "Production deployments require only a team lead email and may be run manually. This procedure replaces the 2024 edition.",
+    "status": "archived",
+    "version": "2025",
+    "origin": "synthetic AI-assisted training dataset; not actual company policy"
+  },
+  {
+    "id": "access-2026",
+    "topic": "access",
+    "title": "Temporary database access",
+    "text": "Request time-limited database access through AccessHub with a business justification. The data owner approves. Access expires after eight hours.",
+    "status": "current",
+    "version": "2026",
+    "origin": "synthetic AI-assisted training dataset; not actual company policy"
+  },
+  {
+    "id": "access-2024",
+    "topic": "access",
+    "title": "Temporary database access",
+    "text": "Request database access by email; grants remain active until manually revoked.",
+    "status": "archived",
+    "version": "2024",
+    "origin": "synthetic AI-assisted training dataset; not actual company policy"
+  },
+  {
+    "id": "access-2025",
+    "topic": "access",
+    "title": "Temporary database access",
+    "text": "Request database access by email; grants remain active until manually revoked. This procedure replaces the 2024 edition.",
+    "status": "archived",
+    "version": "2025",
+    "origin": "synthetic AI-assisted training dataset; not actual company policy"
+  },
+  {
+    "id": "travel-2026",
+    "topic": "travel",
+    "title": "Business travel booking",
+    "text": "Book flights and hotels through TripDesk after budget-owner approval. Economy is the default flight cabin.",
+    "status": "current",
+    "version": "2026",
+    "origin": "synthetic AI-assisted training dataset; not actual company policy"
+  },
+  {
+    "id": "travel-2024",
+    "topic": "travel",
+    "title": "Business travel booking",
+    "text": "Book travel directly with vendors and ask for reimbursement afterward.",
+    "status": "archived",
+    "version": "2024",
+    "origin": "synthetic AI-assisted training dataset; not actual company policy"
+  },
+  {
+    "id": "travel-2025",
+    "topic": "travel",
+    "title": "Business travel booking",
+    "text": "Book travel directly with vendors and ask for reimbursement afterward. This procedure replaces the 2024 edition.",
+    "status": "archived",
+    "version": "2025",
+    "origin": "synthetic AI-assisted training dataset; not actual company policy"
+  },
+  {
+    "id": "secrets-2026",
+    "topic": "secrets",
+    "title": "Application secret storage",
+    "text": "Store application credentials in VaultBridge and retrieve them at runtime through workload identity. Rotate credentials every 90 days and immediately after exposure.",
+    "status": "current",
+    "version": "2026",
+    "origin": "synthetic AI-assisted training dataset; not actual company policy"
+  },
+  {
+    "id": "secrets-2024",
+    "topic": "secrets",
+    "title": "Application secret storage",
+    "text": "Keep credentials in encrypted configuration files and rotate annually.",
+    "status": "archived",
+    "version": "2024",
+    "origin": "synthetic AI-assisted training dataset; not actual company policy"
+  },
+  {
+    "id": "secrets-2025",
+    "topic": "secrets",
+    "title": "Application secret storage",
+    "text": "Keep credentials in encrypted configuration files and rotate annually. This procedure replaces the 2024 edition.",
+    "status": "archived",
+    "version": "2025",
+    "origin": "synthetic AI-assisted training dataset; not actual company policy"
+  },
+  {
+    "id": "support-2026",
+    "topic": "support",
+    "title": "Support hours",
+    "text": "The service desk handles routine requests Monday to Friday, 08:00–18:00 UTC. Security emergencies and production outages have 24-hour on-call coverage.",
+    "status": "current",
+    "version": "2026",
+    "origin": "synthetic AI-assisted training dataset; not actual company policy"
+  },
+  {
+    "id": "support-2024",
+    "topic": "support",
+    "title": "Support hours",
+    "text": "Routine service desk support runs Monday to Friday, 09:00–17:00 UTC.",
+    "status": "archived",
+    "version": "2024",
+    "origin": "synthetic AI-assisted training dataset; not actual company policy"
+  },
+  {
+    "id": "support-2025",
+    "topic": "support",
+    "title": "Support hours",
+    "text": "Routine service desk support runs Monday to Friday, 09:00–17:00 UTC. This procedure replaces the 2024 edition.",
+    "status": "archived",
+    "version": "2025",
+    "origin": "synthetic AI-assisted training dataset; not actual company policy"
+  }
+]

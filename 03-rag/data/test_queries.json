@@ -1,0 +1,86 @@
+[
+  {
+    "id": "password",
+    "question": "I forgot my login secret. How do I regain access?",
+    "relevant_ids": [
+      "password-2026"
+    ]
+  },
+  {
+    "id": "vpn",
+    "question": "Which client and authentication method should I use to connect remotely?",
+    "relevant_ids": [
+      "vpn-2026"
+    ]
+  },
+  {
+    "id": "expenses",
+    "question": "Where do I claim business spending and when is the cutoff?",
+    "relevant_ids": [
+      "expenses-2026"
+    ]
+  },
+  {
+    "id": "incident",
+    "question": "Our live service is down. Who gets alerted and how often do we update?",
+    "relevant_ids": [
+      "incident-2026"
+    ]
+  },
+  {
+    "id": "backup",
+    "question": "How long are database recovery copies kept, and who approves recovery?",
+    "relevant_ids": [
+      "backup-2026"
+    ]
+  },
+  {
+    "id": "laptop",
+    "question": "My company computer disappeared. What should I do first?",
+    "relevant_ids": [
+      "laptop-2026"
+    ]
+  },
+  {
+    "id": "leave",
+    "question": "How far in advance must I ask for vacation and in which system?",
+    "relevant_ids": [
+      "leave-2026"
+    ]
+  },
+  {
+    "id": "release",
+    "question": "What checks and signoffs must be complete before shipping to production?",
+    "relevant_ids": [
+      "release-2026"
+    ]
+  },
+  {
+    "id": "access",
+    "question": "How do I get short-term database permissions and when do they expire?",
+    "relevant_ids": [
+      "access-2026"
+    ]
+  },
+  {
+    "id": "travel",
+    "question": "Where should I reserve a work trip and whose permission is needed?",
+    "relevant_ids": [
+      "travel-2026"
+    ]
+  },
+  {
+    "id": "secrets",
+    "question": "Where should service passwords live and how often do we replace them?",
+    "relevant_ids": [
+      "secrets-2026"
+    ]
+  },
+  {
+    "id": "support",
+    "question": "When can I get normal IT help, and is urgent support available overnight?",
+    "relevant_ids": [
+      "support-2026"
+    ]
+  }
+]

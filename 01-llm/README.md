@@ -1,6 +1,10 @@
 # Module 1: Python neural-network tasks
 
-This standalone implementation covers both tasks read on the course platform. It is not yet adapted to an Autocode starter repository: that repository requires separate Git authorization, and its expected function signatures and tests have not yet been inspected.
+Two implementations are provided: `neural_tasks.py` is a standalone NumPy experiment; `autocode_circle.py` and `autocode_maximum.py` are dependency-free adaptations of the required `NeuronNetwork` interface, submitted as `com/techorda/neuro/demo/service/neuron_network.py` in the respective Autocode branches. Both train during construction and support additional training with `train()`.
+
+The maximum task was completed with 82/100 on 30 November 2026 (automatic tests 30/30, AI review 52/70), commit `1860325c` in branch `three-positive-or-negative-numbers`. The circle implementation is in branch `main`, commit `a38398bd`; its server review is pending. The submitted versions use SGD and MSE, unlike the standalone Adam/BCE experiment described below.
+
+The Autocode maximum implementation measured held-out MAE 0.02021 (worst absolute error 0.11579 on 1,000 examples). The circle implementation measured 99.1% classification accuracy on 1,000 held-out points. It returns a continuous probability from `predict` to match the starter tests, and a binary result from `classify`. The additional-training checks passed for both. These are different networks from the NumPy experiment; do not mix their metrics.
 
 ## Run
 
@@ -22,4 +26,4 @@ Training triples are uniform over [-1,1] cubed. The network predicts a continuou
 
 ## Limitations
 
-Reported metrics are local held-out measurements, not an Autocode score or mentor grade. Uniform synthetic examples do not establish behavior outside the declared domain. Training is CPU based and may take several minutes. Inspect the code and the saved error measurements before adapting it to a required submission interface.
+The metrics in `results/metrics.json` are local held-out measurements for the standalone NumPy networks, not Autocode scores. Uniform synthetic examples do not establish behavior outside the declared domain. Training is CPU based. The Autocode classifier is trained on [-7,7] squared and cannot guarantee correct behavior for arbitrary distant points or exactly on the circle boundary.
