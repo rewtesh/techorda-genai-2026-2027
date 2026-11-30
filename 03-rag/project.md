@@ -38,4 +38,7 @@ The metadata filter depends on correct status labels and should not be used for 
 
 ## Submission status
 
-Code, data and reproducible evaluation are provided. The student's own narrated video and reviewer access to the private repository are still required before portal submission.
+[Watch or download the narrated demonstration (2:56)](https://github.com/rewtesh/techorda-genai-2026-2027/blob/main/03-rag/RAG_demo_with_voice.mp4).
+
+The video shows the actual local CLI through a demonstration console, with Arman Sherim's narration. Inference waiting and speech pauses were shortened. The shown answer omits an inline citation; its source is displayed separately. Reviewer access to this repository is required.
+
