@@ -5,7 +5,7 @@ AI-assisted coursework for Arman Sherim. Original implementations, synthetic dat
 | Folder | Contents | Submission status |
 |---|---|---|
 | `00-introduction` | Research, 20-term vocabulary, resource checklist | Prepared; portal deadline closed |
-| `01-llm` | Two trained neural networks and Autocode adaptations | Maximum 82/100 completed; circle review pending |
+| `01-llm` | Two trained neural networks and Autocode adaptations | Completed: maximum 82/100, circle 79/100 |
 | `02-prompt-engineering` | Travel, cookbook conversion and story summary | Completed: 100, 100, 95 |
 | `03-rag` | Local Qdrant + FastEmbed + LLM pipeline | Code and data prepared; own narrated video needed |
 | `04-advanced-rag` | Reproducible baseline/filter evaluation and reports | Experiment complete; own narrated video needed |

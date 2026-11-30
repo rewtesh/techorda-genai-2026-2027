@@ -2,7 +2,7 @@
 
 Two implementations are provided: `neural_tasks.py` is a standalone NumPy experiment; `autocode_circle.py` and `autocode_maximum.py` are dependency-free adaptations of the required `NeuronNetwork` interface, submitted as `com/techorda/neuro/demo/service/neuron_network.py` in the respective Autocode branches. Both train during construction and support additional training with `train()`.
 
-The maximum task was completed with 82/100 on 30 November 2026 (automatic tests 30/30, AI review 52/70), commit `1860325c` in branch `three-positive-or-negative-numbers`. The circle implementation is in branch `main`, commit `a38398bd`; its server review is pending. The submitted versions use SGD and MSE, unlike the standalone Adam/BCE experiment described below.
+The maximum task was completed with 82/100 on 30 November 2026 (automatic tests 30/30, AI review 52/70), commit `1860325c` in branch `three-positive-or-negative-numbers`. The circle task was completed with 79/100 (automatic tests 30/30, AI review 49/70), branch `main`, commit `a38398bd`. Finish task was confirmed for both. The submitted versions use SGD and MSE, unlike the standalone Adam/BCE experiment described below.
 
 The Autocode maximum implementation measured held-out MAE 0.02021 (worst absolute error 0.11579 on 1,000 examples). The circle implementation measured 99.1% classification accuracy on 1,000 held-out points. It returns a continuous probability from `predict` to match the starter tests, and a binary result from `classify`. The additional-training checks passed for both. These are different networks from the NumPy experiment; do not mix their metrics.
 

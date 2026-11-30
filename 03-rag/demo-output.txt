@@ -1,0 +1,17 @@
+{
+  "sources": [
+    {
+      "id": "access-2026",
+      "topic": "access",
+      "title": "Temporary database access",
+      "text": "Request time-limited database access through AccessHub with a business justification. The data owner approves. Access expires after eight hours.",
+      "status": "current",
+      "version": "2026",
+      "origin": "synthetic AI-assisted training dataset; not actual company policy",
+      "score": 0.7715176456134363
+    }
+  ]
+}
+
+Answer:
+To request temporary database access, contact AccessHub and provide a business justification; the data owner must approve, and access will expire after eight hours. [access-2026]

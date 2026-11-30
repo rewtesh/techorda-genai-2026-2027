@@ -1,0 +1,17 @@
+{
+  "sources": [
+    {
+      "id": "leave-2026",
+      "topic": "leave",
+      "title": "Annual leave requests",
+      "text": "Request annual leave in PeopleDesk at least ten working days ahead. The line manager approves and checks team coverage.",
+      "status": "current",
+      "version": "2026",
+      "origin": "synthetic AI-assisted training dataset; not actual company policy",
+      "score": 0.5447915934988417
+    }
+  ]
+}
+
+Answer:
+Insufficient evidence.
