@@ -1,0 +1,72 @@
+{
+  "method": "NumPy MLP 32/32 ReLU, Adam, 180 epochs; fixed independent train/test seeds",
+  "training_samples_per_task": 12000,
+  "test_samples_per_task": 4000,
+  "circle": {
+    "accuracy": 0.99775,
+    "false_positives": 0,
+    "false_negatives": 9,
+    "near_boundary_accuracy_r4_9_and_r5_1": 1.0
+  },
+  "maximum": {
+    "mae": 0.003687244851785296,
+    "rmse": 0.004956291148384852,
+    "max_absolute_error": 0.030102321944560972,
+    "edge_cases": [
+      {
+        "input": [
+          -1.0,
+          -1.0,
+          -1.0
+        ],
+        "expected": -1.0,
+        "prediction": -0.9654205248894516
+      },
+      {
+        "input": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "expected": 1.0,
+        "prediction": 1.0353264984462802
+      },
+      {
+        "input": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "expected": 0.0,
+        "prediction": 0.01726460547973518
+      },
+      {
+        "input": [
+          -0.9,
+          -0.4,
+          -0.7
+        ],
+        "expected": -0.4,
+        "prediction": -0.3978043228236292
+      },
+      {
+        "input": [
+          1.0,
+          -1.0,
+          0.0
+        ],
+        "expected": 1.0,
+        "prediction": 0.9986182158068391
+      },
+      {
+        "input": [
+          0.5,
+          0.5,
+          -0.2
+        ],
+        "expected": 0.5,
+        "prediction": 0.505682917160855
+      }
+    ]
+  }
+}
